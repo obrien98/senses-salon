@@ -1,0 +1,7 @@
+Business Name: Senses Salon
+Address: 5 Old Post Rd S
+City: Croton on Hudson
+State: NY
+ZIP Code: 10520
+Phone Number: 9142714005
+Email: info@sensessalon.com
